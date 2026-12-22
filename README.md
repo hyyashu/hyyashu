@@ -4,9 +4,9 @@ Full-stack developer from India. I build **AI SaaS products, web apps and automa
 
 ### 🚀 Products I've built & run
 - **[ReplyBash](https://replybash.com)** — AI chatbot for websites (Next.js · TypeScript · Vercel AI SDK · Postgres)
-- **[Replyinger](https://replyinger.com)** — Instagram & Facebook DM automation, with an Android app on the Play Store
-- **Sitebackend** — form backend + headless CMS / content API for websites
-- **[ads_mcp](https://github.com/hyyashu/ads_mcp)** — MCP server for ad platforms (Google Ads)
+- **[Replyinger](https://replyinger.com)** — Instagram & Facebook DM automation · [Android app on Google Play](https://play.google.com/store/apps/details?id=com.replyinger.app)
+- **[Sitebackend](https://sitebackend.com)** — form backend + headless CMS / content API for websites
+- **[AdSuperb](https://adsuperb.com)** — MCP server for ad & marketing platforms: Google Ads, Google Tag Manager, Search Console, GA4, Meta Ads (Instagram & Facebook) and Bing Ads
 - **Arrow Game** — puzzle game built in Godot, live on the Play Store
 
 ### 🛠️ Stack
