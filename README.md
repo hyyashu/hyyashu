@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Yash 👋
 
-<!--
-**hyyashu/hyyashu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer from India. I build **AI SaaS products, web apps and automations** — and run them in production myself.
 
-Here are some ideas to get you started:
+### 🚀 Products I've built & run
+- **[ReplyBash](https://replybash.com)** — AI chatbot for websites (Next.js · TypeScript · Vercel AI SDK · Postgres)
+- **[Replyinger](https://replyinger.com)** — Instagram & Facebook DM automation, with an Android app on the Play Store
+- **Sitebackend** — form backend + headless CMS / content API for websites
+- **[ads_mcp](https://github.com/hyyashu/ads_mcp)** — MCP server for ad platforms (Google Ads)
+- **Arrow Game** — puzzle game built in Godot, live on the Play Store
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Stack
+TypeScript · React · Next.js · Node.js · Postgres · Supabase · Vercel AI SDK · Claude API · MCP · Docker · Dokploy · Cloudflare · Godot
+
+### 💼 Client work — [KLAVOYANT](https://klavoyant.com)
+Websites, web apps and Google / Meta Ads for clinics, labs, real estate, education and e-commerce brands in India, Canada and the US.
+
+### 📫 Reach me
+- Email: hey.hyyashu@gmail.com
+- Web: [hyyashu.com](https://hyyashu.com)
+
+> Most of my product repos are private — happy to walk through code on a call.
